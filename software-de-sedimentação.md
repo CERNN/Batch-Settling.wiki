@@ -1,1 +1,0 @@
-Nessa wiki encontram-se a modelagem matemática e numérica utilizada no software para problema de sedimentação de adensantes.
