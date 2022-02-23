@@ -85,8 +85,10 @@ Logo o equacionamento para o modelo de sedimentação é composto pela a forma c
 
 para resolução numérica do problema as equações constitutivas para pressão dos sólidos Ps Eq. (4), permeabilidade K Eq. (7) e a função esfericidade θ(ϕ) Eq. (10)devem ser inseridas na equação (11).
 
- A figura 1 ilustra a representação do domínio físico e as condições de contorno para o processo de sedimentação de partículas ao longo de um canal vertical. As equações utilizadas são válidas para o domínio de 0 ≤ t ≤ tf e 0 ≤ z ≤ H0, sendo tf  o tempo final da sedimentação e H0 a altura do canal. 
+ A figura 1 ilustra a representação do domínio físico e as condições de contorno para o processo de sedimentação de partículas ao longo de um canal vertical. As equações utilizadas são válidas para o domínio de 0 ≤ t ≤ tf e 0 ≤ z ≤ H0, sendo tf  o tempo final da sedimentação e H0 a altura do canal.
+ 
 ![image](https://user-images.githubusercontent.com/93991458/155232733-a24f28eb-fd0d-4722-91fa-949870718ab3.png)
+
 Figura 1 - Detalhes do processo de sedimentação e suas condições de contorno.
 
 As condições de contorno no canal são descritas matematicamente da seguinte forma:
